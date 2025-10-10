@@ -1,18 +1,95 @@
-<!DOCTYPE html>
-
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme — Modern Starter</title>
+  <meta name="description" content="A clean, responsive starter landing page." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
+  <header class="site-header">
+    <nav class="nav container" id="site-nav" data-open="false">
+      <a class="brand" href="#home" aria-label="Acme home">Acme</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="theme-toggle" class="link" type="button" aria-pressed="false" title="Toggle theme">Dark</button></li>
+      </ul>
+    </nav>
+  </header>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>Build something people love</h1>
+        <p>A minimal, fast, and accessible template to launch your next idea.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get started</a>
+          <a class="btn secondary" href="#features">Learn more</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/create-octocat.png" alt="Mascot illustration" />
+      </div>
+    </section>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+    <section id="features" class="section container">
+      <h2>Features</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Responsive by default</h3>
+          <p>Looks great on phones, tablets, and desktops with no extra work.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Semantic HTML, focus states, and color contrast that meets WCAG.</p>
+        </article>
+        <article class="card">
+          <h3>Themeable</h3>
+          <p>Toggle light and dark themes; customize with CSS variables.</p>
+        </article>
+      </div>
+    </section>
 
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p>This starter is a single HTML file, a stylesheet, and a tiny script. No build step required.</p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Acme. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

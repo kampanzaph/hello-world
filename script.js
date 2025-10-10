@@ -22,6 +22,9 @@
     }
   }
 
+  // Initialize toggle label/state to match current theme
+  setTheme(root.classList.contains('light'));
+
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       const isLight = !root.classList.contains('light');
